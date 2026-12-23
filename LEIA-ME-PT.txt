@@ -1,0 +1,15 @@
+DRAG RACING 3D — PROTÓTIPO ANDROID ATUALIZADO
+
+A versão inclui alternância entre três câmaras: traseira, lateral e interior.
+A vista lateral é uma câmara de acompanhamento simplificada num cenário 3D
+geométrico. Não é ainda equivalente visualmente ao Rush Racing 2.
+
+A compilação na nuvem continua igual:
+1. Extrai o ZIP no Android.
+2. Envia todos os ficheiros para um repositório GitHub.
+3. Abre Actions > Build Drag Racing APK > Run workflow.
+4. Descarrega o artifact DragRacing3D-debug-apk quando terminar com sucesso.
+5. Extrai o APK do artifact e instala-o.
+
+Este é um protótipo técnico original. Não inclui modelos detalhados, física avançada,
+rivais, áudio, garagem completa ou conteúdo copiado do Rush Racing 2.
