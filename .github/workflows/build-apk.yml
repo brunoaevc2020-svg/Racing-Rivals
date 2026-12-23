@@ -12,7 +12,8 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      - name: Configure Android SDK
+        run: echo "sdk.dir=$ANDROID_HOME" > local.properties
       - name: Install Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
