@@ -13,4 +13,5 @@ public class DragView extends GLSurfaceView {
     public void setThrottle(boolean on){renderer.setThrottle(on);}
     public void shiftGear(){renderer.shiftGear();}
     public void setCockpit(boolean on){renderer.setCockpit(on);}
+    public void setCameraMode(int mode){renderer.setCameraMode(mode);}
 }
