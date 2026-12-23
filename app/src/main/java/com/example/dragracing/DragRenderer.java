@@ -18,6 +18,7 @@ public class DragRenderer implements GLSurfaceView.Renderer {
 
     public void setThrottle(boolean b){throttle=b;}
     public void setCameraMode(int mode){cameraMode=mode;}
+    public void setCockpit(boolean on){cameraMode=on?2:0;}
     public void shiftGear(){if(gear<6 && rpm>0.42f){gear++;rpm=0.28f;}}
 
     @Override public void onSurfaceCreated(GL10 gl,EGLConfig cfg){
